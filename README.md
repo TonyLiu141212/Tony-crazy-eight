@@ -1,20 +1,35 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Tony's Crazy Eights
 
-# Run and deploy your AI Studio app
+A classic Crazy Eights card game built with React, Tailwind CSS, and Motion.
 
-This contains everything you need to run your app locally.
+## Features
+- Standard 52-card deck.
+- 10 cards dealt to each player.
+- Challenging AI opponent.
+- Smooth animations and responsive design.
+- "8" is a wild card.
 
-View your app in AI Studio: https://ai.studio/apps/0c0eacd1-0cb3-4581-8cc1-8aa4f2bacbde
+## Deployment to Vercel
 
-## Run Locally
+1. **Push to GitHub**:
+   - Create a new repository on GitHub.
+   - Initialize git in your project: `git init`
+   - Add files: `git add .`
+   - Commit: `git commit -m "Initial commit"`
+   - Push to GitHub:
+     ```bash
+     git remote add origin <your-github-repo-url>
+     git branch -M main
+     git push -u origin main
+     ```
 
-**Prerequisites:**  Node.js
+2. **Deploy on Vercel**:
+   - Go to [Vercel](https://vercel.com).
+   - Click "Add New" -> "Project".
+   - Import your GitHub repository.
+   - Vercel will automatically detect the Vite project.
+   - Click "Deploy".
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Environment Variables
+If you plan to use Gemini AI features, add the following environment variable in Vercel:
+- `GEMINI_API_KEY`: Your Google AI Studio API Key.
